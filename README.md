@@ -64,18 +64,18 @@ My primary contributions focused on the development of the timetable and schedul
 
 ---
 
-## Screenshots
+## Security and Data Integrity
 
-Project screenshots and demonstrations will be added here.
+The system uses server-side validation, MySQL connection pooling, and parameterized queries to support secure database interactions and maintain data consistency.
 
 ---
 
 ## Skills Demonstrated
 
 - Full-stack web development
-- Database integration
+- Relational database integration
 - Component-based development
-- Scheduling and conflict detection
+- Scheduling algorithms and conflict detection
 - User interface development
 - Collaborative software development
 - Git version control
